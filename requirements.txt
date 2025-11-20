@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+statsmodels
+arch
+scikit-learn
+matplotlib
+seaborn
+numba
+pyarrow
+yfinance
+torch
+pytorch-lightning
